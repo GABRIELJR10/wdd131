@@ -1,0 +1,125 @@
+﻿:root {
+    --primary-color: #1b4965;
+    --secondary-color: #62b6cb;
+    --background-color: #f5f7fa;
+    --text-color: #17252a;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 1.5rem 1rem;
+    text-align: center;
+}
+
+header h1 {
+    font-family: "Playfair Display", serif;
+    margin: 0 0 1rem;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    padding: 0.7rem 1rem;
+    border-radius: 0.3rem;
+    font-weight: 500;
+}
+
+nav a:hover,
+nav a:focus,
+nav a.active {
+    background-color: var(--secondary-color);
+    color: #102a36;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+main h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.temple-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.temple-card {
+    background-color: var(--white);
+    border-radius: 0.5rem;
+    padding: 1rem;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+    text-align: center;
+}
+
+.temple-card h3 {
+    color: var(--primary-color);
+    font-family: "Playfair Display", serif;
+}
+
+.temple-card p {
+    line-height: 1.5;
+}
+
+.temple-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 0.3rem;
+}
+
+.no-results {
+    text-align: center;
+    grid-column: 1 / -1;
+}
+
+footer {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    text-align: center;
+    color: var(--white);
+    background-color: var(--primary-color);
+}
+
+footer p {
+    margin: 0.5rem;
+}
+
+@media screen and (min-width: 600px) {
+    .temple-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (min-width: 900px) {
+    .temple-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
