@@ -17,3 +17,6 @@ products.forEach((product) => {
 
     productSelect.appendChild(option);
 });
+
+document.querySelector("#lastModified").textContent =
+    document.lastModified;

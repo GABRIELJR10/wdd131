@@ -32,3 +32,5 @@ if (productName && rating && installDate) {
     reviewCountElement.textContent =
         localStorage.getItem("reviewCount") || 0;
 }
+document.querySelector("#lastModified").textContent =
+    document.lastModified;
