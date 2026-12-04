@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore beginner-friendly programming tutorials in HTML, CSS, JavaScript, and Python.">
+    <meta name="author" content="Gabriel Junior Saidi Kalokola">
+    <title>Tutorials | LearnTech</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="index.html">LearnTech</a>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tutorials.html" aria-current="page">Tutorials</a></li>
+                <li><a href="resources.html">Resources</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-heading">
+            <h1>Programming Tutorials</h1>
+            <p>Build your technology skills one lesson at a time.</p>
+        </section>
+        <div class="feature-image">
+            <img src="images/photo.webp" alt="A teacher demonstrating HTML programming" width="900" height="500"
+                loading="lazy">
+        </div>
+
+        <div class="tutorial-list">
+            <article class="tutorial-card">
+                <h2>1. Introduction to HTML</h2>
+                <p>
+                    HTML means HyperText Markup Language. It provides the
+                    structure and content of a web page.
+                </p>
+                <h3>What you will learn</h3>
+                <ul>
+                    <li>Basic HTML document structure</li>
+                    <li>Headings and paragraphs</li>
+                    <li>Links and images</li>
+                    <li>Lists and semantic elements</li>
+                </ul>
+                <pre><code>&lt;h1&gt;Hello, World!&lt;/h1&gt;
+&lt;p&gt;My first web page.&lt;/p&gt;</code></pre>
+            </article>
+
+            <article class="tutorial-card">
+                <h2>2. Introduction to CSS</h2>
+                <p>
+                    CSS means Cascading Style Sheets. It controls the
+                    appearance and layout of web pages.
+                </p>
+                <h3>What you will learn</h3>
+                <ul>
+                    <li>Colors and typography</li>
+                    <li>Margins and padding</li>
+                    <li>Flexbox and Grid</li>
+                    <li>Responsive design</li>
+                </ul>
+                <pre><code>body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+}</code></pre>
+            </article>
+
+            <article class="tutorial-card">
+                <h2>3. Introduction to JavaScript</h2>
+                <p>
+                    JavaScript is a programming language that makes websites
+                    interactive and dynamic.
+                </p>
+                <h3>What you will learn</h3>
+                <ul>
+                    <li>Variables and data types</li>
+                    <li>Functions and conditions</li>
+                    <li>Events and DOM manipulation</li>
+                    <li>Arrays and objects</li>
+                </ul>
+                <pre><code>function greet() {
+    alert("Welcome to LearnTech!");
+}</code></pre>
+            </article>
+
+            <article class="tutorial-card">
+                <h2>4. Introduction to Python</h2>
+                <p>
+                    Python is a beginner-friendly programming language used
+                    in software development, automation, and data science.
+                </p>
+                <h3>What you will learn</h3>
+                <ul>
+                    <li>Variables and data types</li>
+                    <li>Conditions and loops</li>
+                    <li>Functions</li>
+                    <li>Lists and dictionaries</li>
+                </ul>
+                <pre><code>name = "LearnTech"
+print(f"Welcome to {name}!")</code></pre>
+            </article>
+        </div>
+        <section class="quiz-section">
+            <h2>Test Your Programming Knowledge</h2>
+            <p>Choose the correct answer to check your understanding.</p>
+
+            <form id="quiz-form">
+                <label for="quiz-topic">Which language structures a web page?</label>
+                <select id="quiz-topic" name="topic" required>
+                    <option value="">Choose an answer</option>
+                    <option value="HTML">HTML</option>
+                    <option value="CSS">CSS</option>
+                    <option value="Python">Python</option>
+                </select>
+
+                <button class="button" type="submit">Check My Answer</button>
+            </form>
+
+            <p id="quiz-result" aria-live="polite"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 LearnTech | Learn Technology and Programming</p>
+        <a href="references.html">References</a>
+    </footer>
+</body>
+
+</html>
